@@ -1,0 +1,20 @@
+/* Shared by the studio home page and the "more games" block on every game page */
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:clamp(20px,3vw,36px)}
+.gcard{display:flex;flex-direction:column;border-radius:28px;overflow:hidden;background:var(--bg);color:var(--fg);text-decoration:none}
+.gcard img{width:100%;height:auto;aspect-ratio:1024/500;object-fit:cover}
+.gcard>div{padding:clamp(22px,3vw,34px);display:flex;flex-direction:column;align-items:flex-start;flex:1}
+.gcard h3{font:800 32px/1.1 "Baloo 2",system-ui,sans-serif;margin:0 0 8px}
+.gcard p{margin:0 0 22px;max-width:46ch}
+.gfoot{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;font:700 19px/1.2 "Baloo 2",system-ui,sans-serif}
+.go{display:inline-flex;align-items:center;min-height:50px;padding:6px 26px;border-radius:25px;background:var(--ac);color:#1e1e1e}
+.gcard:hover .go{text-decoration:underline}
+.gcard:focus-visible{outline:4px solid var(--ac);outline-offset:4px}
+.soon{color:var(--ac)}
+.gmore{padding:clamp(48px,7vw,92px) 0}
+.gmore h2{margin-bottom:30px}
+.home{background:#fff}
+.home .intro{padding-top:clamp(44px,7vw,96px);padding-bottom:clamp(32px,4vw,56px)}
+.home .intro h1{max-width:15ch}
+.home .langs a[aria-current]{background:none;box-shadow:inset 0 -3px 0 var(--blue);border-radius:0}
+.home .contact{padding-top:clamp(52px,7vw,96px);padding-bottom:clamp(52px,7vw,96px)}
+@media(min-width:760px){.gmore .gcard:only-child{display:grid;grid-template-columns:1.25fr 1fr}.gmore .gcard:only-child img{height:100%;aspect-ratio:auto}}

@@ -1,13 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://softwaremab2026.github.io/</loc></url>
-<url><loc>https://softwaremab2026.github.io/sliding-puzzle/</loc></url>
 <url><loc>https://softwaremab2026.github.io/tr/</loc></url>
-<url><loc>https://softwaremab2026.github.io/sliding-puzzle/tr/</loc></url>
 <url><loc>https://softwaremab2026.github.io/de/</loc></url>
-<url><loc>https://softwaremab2026.github.io/sliding-puzzle/de/</loc></url>
+<url><loc>https://softwaremab2026.github.io/fr/</loc></url>
+<url><loc>https://softwaremab2026.github.io/it/</loc></url>
 <url><loc>https://softwaremab2026.github.io/es/</loc></url>
-<url><loc>https://softwaremab2026.github.io/sliding-puzzle/es/</loc></url>
 <url><loc>https://softwaremab2026.github.io/pt/</loc></url>
+<url><loc>https://softwaremab2026.github.io/sliding-puzzle/</loc></url>
+<url><loc>https://softwaremab2026.github.io/sliding-puzzle/tr/</loc></url>
+<url><loc>https://softwaremab2026.github.io/sliding-puzzle/de/</loc></url>
+<url><loc>https://softwaremab2026.github.io/sliding-puzzle/es/</loc></url>
 <url><loc>https://softwaremab2026.github.io/sliding-puzzle/pt/</loc></url>
+<url><loc>https://softwaremab2026.github.io/stickman-pose/</loc></url>
+<url><loc>https://softwaremab2026.github.io/stickman-pose/tr/</loc></url>
+<url><loc>https://softwaremab2026.github.io/stickman-pose/de/</loc></url>
+<url><loc>https://softwaremab2026.github.io/stickman-pose/fr/</loc></url>
+<url><loc>https://softwaremab2026.github.io/stickman-pose/it/</loc></url>
+<url><loc>https://softwaremab2026.github.io/stickman-pose/es/</loc></url>
+<url><loc>https://softwaremab2026.github.io/stickman-pose/pt/</loc></url>
 </urlset>
